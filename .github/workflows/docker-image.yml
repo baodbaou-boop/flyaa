@@ -25,4 +25,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ghcr.io/baodbaou-boop/flyeo-iaure:latest
+          tags: ghcr.io/baodbaou-boop/flyeo-iure:latest
